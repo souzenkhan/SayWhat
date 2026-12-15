@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		1812DAE62A0AD1BE005EBCB5 /* QRScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1812DAE42A0AD1BE005EBCB5 /* QRScanner.swift */; };
 		1812DAE72A0AD1BE005EBCB5 /* SayWhat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1812DAE52A0AD1BE005EBCB5 /* SayWhat.swift */; };
+		A91C00010000000000000001 /* RecentVenues.swift in Sources */ = {isa = PBXBuildFile; fileRef = A91C00010000000000000002 /* RecentVenues.swift */; };
 		185196B1263B0F89009140BC /* Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185196B0263B0F89009140BC /* Setup.swift */; };
 		186F10CF263AFD6C00E7A9B9 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 186F10CD263AFD6C00E7A9B9 /* Info.plist */; };
 		186F10D0263AFD6C00E7A9B9 /* LandmarksTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186F10CE263AFD6C00E7A9B9 /* LandmarksTests.swift */; };
@@ -37,6 +38,7 @@
 /* Begin PBXFileReference section */
 		1812DAE42A0AD1BE005EBCB5 /* QRScanner.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QRScanner.swift; sourceTree = "<group>"; };
 		1812DAE52A0AD1BE005EBCB5 /* SayWhat.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SayWhat.swift; sourceTree = "<group>"; };
+		A91C00010000000000000002 /* RecentVenues.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentVenues.swift; sourceTree = "<group>"; };
 		185196B0263B0F89009140BC /* Setup.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Setup.swift; sourceTree = "<group>"; };
 		186F10CD263AFD6C00E7A9B9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ../../../Backups/Landmarks/Landmarks/LandmarksTests/Info.plist; sourceTree = "<group>"; };
 		186F10CE263AFD6C00E7A9B9 /* LandmarksTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LandmarksTests.swift; path = ../../../Backups/Landmarks/Landmarks/LandmarksTests/LandmarksTests.swift; sourceTree = "<group>"; };
@@ -100,6 +102,7 @@
 				4EEE3E172F8AD8CF00E97ED6 /* Assets.xcassets */,
 				1812DAE42A0AD1BE005EBCB5 /* QRScanner.swift */,
 				1812DAE52A0AD1BE005EBCB5 /* SayWhat.swift */,
+				A91C00010000000000000002 /* RecentVenues.swift */,
 				18F7D92F24A4EB9B00DDAC34 /* AppDelegate.swift */,
 				18F7D93124A4EB9B00DDAC34 /* SceneDelegate.swift */,
 				18F7D95124A54AAF00DDAC34 /* About.swift */,
@@ -235,6 +238,7 @@
 				9D224A3A2F959991009EBEC8 /* ListeningView.swift in Sources */,
 				18F7D93024A4EB9B00DDAC34 /* AppDelegate.swift in Sources */,
 				1812DAE72A0AD1BE005EBCB5 /* SayWhat.swift in Sources */,
+				A91C00010000000000000001 /* RecentVenues.swift in Sources */,
 				185196B1263B0F89009140BC /* Setup.swift in Sources */,
 				18F7D95224A54AAF00DDAC34 /* About.swift in Sources */,
 				18B5702D24AB888F00810D86 /* Help.swift in Sources */,
