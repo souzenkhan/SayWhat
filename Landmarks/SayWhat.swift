@@ -102,11 +102,13 @@ struct SayWhat: View {
 
                             Spacer()
 
-                            Text("View All")
-                                .font(.caption)
-                                .foregroundColor(AppTheme.blue)
-                        }
+                            NavigationLink(destination: RecentVenues()) {
+                                Text("View All")
+                                    .font(.caption)
+                                    .foregroundColor(AppTheme.blue)
+                            }
 
+                        }
                         VenueRow(title: "City Museum", subtitle: "Visited Yesterday", icon: "building.columns")
                         VenueRow(title: "Starlight Cinema", subtitle: "Visited 3 days ago", icon: "film")
                     }
